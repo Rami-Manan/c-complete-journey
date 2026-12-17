@@ -1,14 +1,14 @@
-#include <stdio.h>   /* Standard I/O library for printf() and scanf() */
+#include <stdio.h>   /* Standard I/O library for printf() and scanf(). */
 
 int main()
 {
-    int i = 1;   /* Start from 1 (first odd number) */
-    int n;       /* Variable to store the user's limit */
+    int i = 1;   /* Start from 1 (first odd number). */
+    int n;       /* Variable to store the user's limit. */
 
     printf("Enter limit: ");
-    scanf("%d", &n);   /* Read the limit from user input */
+    scanf("%d", &n);   /* Read the limit from user input. */
 
-    /* Edge case: if user enters 0 or negative, print a warning. */
+    /* Edge case: if user enters 0 or negative, print a warning */
     if (n < 1)
     {
         printf("Please enter a positive number!\n");
