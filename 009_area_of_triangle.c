@@ -10,9 +10,9 @@ int main()           /* Main function - program starts here */
     printf("Enter the Height of Triangle : ");   /* Prompt user to enter height. */
     scanf("%f", &b);                             /* Read and store float input in b */
 
-    c = 0.5 * a * b;   /* Apply triangle area formula : Area = 1/2 * base * height */
+    c = 0.5 * a * b;   /* Apply triangle area formula : Area = 1/2 * base * height. */
 
-    printf("Area of Triangle = %.2f\n", c);   /* Print area upto 2 decimal places */
+    printf("Area of Triangle = %.2f\n", c);   /* Print area upto 2 decimal places. */
 
     return 0;   /* Return 0 = program executed successfully */
 }
