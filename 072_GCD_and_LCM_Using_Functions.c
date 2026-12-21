@@ -1,12 +1,12 @@
 /*
 GCD (Greatest Common Divisor): Also known as HCF (Highest Common Factor), it is the largest number that divides evenly into all given numbers- 
--without leaving a remainder.
-LCM (Least Common Multiple): It is the smallest number that is a multiple of all the given numbers.
+-without leaving a remainder
+LCM (Least Common Multiple): It is the smallest number that is a multiple of all the given numbers
 */
 
 #include <stdio.h>
 
-/* Find GCD using Euclidean algorithm. */
+/* Find GCD using Euclidean algorithm */
 int findGCD(int a, int b)
 {
     while(b != 0)
