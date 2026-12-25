@@ -1,8 +1,8 @@
 #include <stdio.h>   /* Standard I/O library for printf() and scanf() */
 
-int main()           /* Main function - program starts here */
+int main()           /* Main function - program starts here. */
 {
-    int a, b;         /* Declare integers for user input */
+    int a, b;         /* Declare integers for user input .*/
     int c, d, e, g;   /* Declare integers for add, sub, mul, modulo */
     float f;          /* Declare float for division result */
 
